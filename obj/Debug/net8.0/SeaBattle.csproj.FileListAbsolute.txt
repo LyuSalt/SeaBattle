@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\SeaBattle\SeaBattle\bin\Debug\net8.0\SeaBattle.exe
+C:\Users\user\source\repos\SeaBattle\SeaBattle\bin\Debug\net8.0\SeaBattle.deps.json
+C:\Users\user\source\repos\SeaBattle\SeaBattle\bin\Debug\net8.0\SeaBattle.runtimeconfig.json
+C:\Users\user\source\repos\SeaBattle\SeaBattle\bin\Debug\net8.0\SeaBattle.dll
+C:\Users\user\source\repos\SeaBattle\SeaBattle\bin\Debug\net8.0\SeaBattle.pdb
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\SeaBattle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\SeaBattle.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\SeaBattle.AssemblyInfo.cs
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\SeaBattle.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\SeaBattle.dll
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\refint\SeaBattle.dll
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\SeaBattle.pdb
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\SeaBattle.genruntimeconfig.cache
+C:\Users\user\source\repos\SeaBattle\SeaBattle\obj\Debug\net8.0\ref\SeaBattle.dll
